@@ -1,12 +1,35 @@
-# Python
-__pycache__/
-*.py[cod]
-.venv/
-venv/
-.env
+# Logs / caches
+logs
+*.log
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+yarn-error.log*
 
-# OS / IDE
+# Dependencies
+node_modules
+
+# Build
+dist
+dist-ssr
+*.local
+
+# Env
+.env
+.env.*
+!.env.example
+
+# Editor / OS
 .DS_Store
 Thumbs.db
-.idea/
-.vscode/
+.idea
+.vscode/*
+!.vscode/extensions.json
+
+# TypeScript
+*.tsbuildinfo
+
+# Python (若以后混用)
+__pycache__/
+.venv/
+venv/
